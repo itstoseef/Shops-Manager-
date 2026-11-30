@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+
+<defs>
+  <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#171D1B"/>
+    <stop offset="50%" stop-color="#35453E"/>
+    <stop offset="100%" stop-color="#647F70"/>
+  </linearGradient>
+
+  <linearGradient id="glass" x2="1" y2="1">
+    <stop stop-color="#FFFFFF" stop-opacity=".15"/>
+    <stop offset="1" stop-color="#FFFFFF" stop-opacity=".03"/>
+  </linearGradient>
+
+  <linearGradient id="shine">
+    <stop stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#FFFFFF" stop-opacity=".12"/>
+    <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+
+  <clipPath id="clip">
+    <rect width="1200" height="280" rx="24"/>
+  </clipPath>
+</defs>
+
+<g clip-path="url(#clip)">
+
+<rect width="1200" height="280" rx="24" fill="url(#bg)"/>
+
+<circle cx="1140" cy="0" r="170" fill="#FFFFFF" opacity=".04"/>
+<circle cx="1080" cy="280" r="130" fill="#FFFFFF" opacity=".04"/>
+
+<rect x="-300" y="0" width="260" height="280" fill="url(#shine)">
+  <animate attributeName="x" from="-300" to="1400" dur="7s" repeatCount="indefinite"/>
+</rect>
+
+<g transform="translate(160 135)">
+
+<circle r="93" fill="#171D1B" stroke="#647F70" stroke-width="2"/>
+
+<circle r="106" fill="none" stroke="#A8B9AC" stroke-opacity=".25" stroke-width="3"/>
+
+<circle r="106" fill="none" stroke="#D1DED4" stroke-width="4" stroke-dasharray="160 506" stroke-linecap="round">
+  <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/>
+</circle>
+
+<rect x="-62" y="-62" width="124" height="124" rx="26" fill="url(#glass)"/>
+
+<g fill="none" stroke="#D1DED4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+
+<path d="M-42 -20 L-30 -48 H30 L42 -20"/>
+<path d="M-38 -8 V38 H38 V-8"/>
+<path d="M-13 38 V10 H13 V38"/>
+<path d="M-42 -20 Q-42 0 -21 -12 Q0 5 0 -20 Q0 5 21 -12 Q42 0 42 -20"/>
+
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4s" repeatCount="indefinite"/>
+
+</g>
+</g>
+
+<text x="330" y="53" font-family="Arial,sans-serif" font-size="15" letter-spacing="4" fill="#C8D3CC">RETAIL MANAGEMENT SOFTWARE</text>
+
+<text x="325" y="125" font-family="Arial,sans-serif" font-size="65" font-weight="bold" fill="#EFF3EF">Shop Manager</text>
+
+<text x="330" y="167" font-family="Arial,sans-serif" font-size="24" fill="#D1DED4">Manage smarter. Grow better.</text>
+
+<line x1="330" y1="190" x2="1120" y2="190" stroke="#A8B9AC" stroke-opacity=".4"/>
+
+<rect x="330" y="210" width="140" height="36" rx="8" fill="url(#glass)" stroke="#8FA99A"/>
+<text x="400" y="233" text-anchor="middle" font-family="Arial" font-size="15" fill="#EFF3EF">Windows</text>
+
+<rect x="485" y="210" width="150" height="36" rx="8" fill="url(#glass)" stroke="#8FA99A"/>
+<text x="560" y="233" text-anchor="middle" font-family="Arial" font-size="15" fill="#EFF3EF">Version 1.0.0</text>
+
+<rect x="650" y="210" width="150" height="36" rx="8" fill="url(#glass)" stroke="#8FA99A"/>
+<text x="725" y="233" text-anchor="middle" font-family="Arial" font-size="15" fill="#EFF3EF">30-Day Trial</text>
+
+</g>
+</svg>
